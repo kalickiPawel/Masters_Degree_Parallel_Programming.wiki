@@ -1,85 +1,77 @@
-# Large size matrix multiplication C++11 Threads
-
-## Experiments for Ubuntu:
-
-Device specification:
-Ubuntu 19.10
-Processor: Intel Core i5-7360U 2.30 GHz
-threads num: 4
-
-compiler: g++ 9.2.1
-
-Results (average results of 3 tests):
+# Large size matrix multiplication C++11 Threads #
 
 | Matrix size | Threads num |
 |:---:|:----:|
 | 4000 | 4 |
 
-BEZ PODZIAŁU NA WĄTKI - sekwencyjnie
+## Experiments for Ubuntu: ##
 
-AxB
-27.9495 sec
+### Device specification: ###
 
-AxB' (macierz B transponowana, proces transpozycji wliczony w czas badania)
-27.9027667 sec
+<table>
+<tr><th colspan="2">Ubuntu 19.10</th></tr>
+<tr><th>processor:</th><td>Intel Core i5-7360U 2.30 GHz</td></tr>
+<tr><th>threads num:</th><td>4</td></tr>
+<tr><th>compiler:</th><td>g++ 9.2.1</td></tr>
+</table>
 
-AxB' (macierz B transponowana, proces transpozycji NIE wliczony w czas badania)
-27.5211333 sec
+### Results (average results of 3 tests): ###
 
-Z PODZIAŁEM NA WĄTKI - równolegle
+#### without threads - sequentially ####
 
-AxB
-6.82374 sec
+<table>
+<tr><th>Operation</th><th>Time [s]</th></tr>
+<tr><th>AxB</th><td>27.9495000</td></tr>
+<tr><th>AxB' with transpose time</th><td>27.9027667</td></tr>
+<tr><th>AxB' without transpose time</th><td>27.5211333</td></tr>
+</table>
 
-AxB' (macierz B transponowana, proces transpozycji wliczony w czas badania)
-9.19393 sec
+#### with threads - parallel ####
 
-AxB' (macierz B transponowana, proces transpozycji NIE wliczony w czas badania)
-6.7478 sec
+<table>
+<tr><th>Operation</th><th>Time [s]</th></tr>
+<tr><th>AxB</th><td>6.82374</td></tr>
+<tr><th>AxB' with transpose time</th><td>9.19393</td></tr>
+<tr><th>AxB' without transpose time</th><td>6.74780</td></tr>
+</table>
 
-Wniosek:
-Zrównoleglenie działań znacząco przyspiesza wykonywanie operacji.
-Można zaobserwować około czterokrotne przyspieszenie (tyle ile jest wątków)
-Transponowanie przyspiesza operacje na macierzach ale nieznacznie.
-Jeśli włączy się proces transponowania do liczenia czasu w badaniu
-nastąpi pogorszenie wyników czasowych.
+#### Conclusions ####
 
-dodatkowo dla maszyny:
+<p>Was observed about four-fold (as many as there are threads) reduction in the time taken to complete the operations using threads. B-matrix transposition reduce the time taken to complete the operations but slightly. If the time of transposition process would be included to time taken to complete the operations time the results will deteriorate.</p>
 
-MacBook Pro (Retina, 13-inch, Early 2015)
-Processor: 2,7 Hz Dual-Core Intel Core i5
-Memory: 8GB 1867 MHz DDR3
-Ilosc rdzeni: 2
-Ilosc wątków: 4
+## Experiments for MacOS: ##
 
-kompilator: clang++ 11.0.0 -std=gnu++14 libc++ with C++11 support
+### Device specification: ###
 
-WYNIKI (uśrednione na podstawie 3 prób):
-rozmiar macierzy: 	4000
-ilość wątków:		4
+<table>
+<tr><th colspan="2">MacBook Pro (Retina, 13-inch, Early 2015)</th></tr>
+<tr><th>processor:</th><td>2,7 Hz Dual-Core Intel Core i5</td></tr>
+<tr><th>memory:</th><td>8GB 1867 MHz DDR3</td></tr>
+<tr><th>cores num:</th><td>2</td></tr>
+<tr><th>threads num:</th><td>4</td></tr>
+<tr><th>compiler:</th><td>clang++ 11.0.0 -std=gnu++14 libc++ with C++11 support</td></tr>
+</table>
 
-BEZ PODZIAŁU NA WĄTKI - sekwencyjnie
+### Results (average results of 3 tests): ###
 
-AxB
-389.541666 sec
+#### without threads - sequentially ####
 
-AxB' (macierz B transponowana, proces transpozycji wliczony w czas badania)
-371.020333 sec
+<table>
+<tr><th>Operation</th><th>Time [s]</th></tr>
+<tr><th>AxB</th><td>389.541666</td></tr>
+<tr><th>AxB' with transpose time</th><td>371.020333</td></tr>
+<tr><th>AxB' without transpose time</th><td>372.299666</td></tr>
+</table>
 
-AxB' (macierz B transponowana, proces transpozycji NIE wliczony w czas badania)
-372.299666 sec
+#### with threads - parallel ####
 
-Z PODZIAŁEM NA WĄTKI - równolegle
+<table>
+<tr><th>Operation</th><th>Time [s]</th></tr>
+<tr><th>AxB</th><td>103.6710000</td></tr>
+<tr><th>AxB' with transpose time</th><td>96.7163333</td></tr>
+<tr><th>AxB' without transpose time</th><td>98.6590000</td></tr>
+</table>
 
-AxB
-103.671 sec
+#### Conclusions ####
 
-AxB' (macierz B transponowana, proces transpozycji wliczony w czas badania)
-96.7163333 sec
-
-AxB' (macierz B transponowana, proces transpozycji NIE wliczony w czas badania)
-98.659 sec
-
-Wniosek:
-Wystąpiła prawie czterokrotna redukcja czasu przetwarzania operacji przy wykorzystaniu wielu wątków.
-Transpozycja macierzy B również wpływa pozytywnie (ale nieznacznie) na czas wykonywania operacji mnożenia.
+<p>Was observed about four-fold (as many as there are threads) reduction in the time taken to complete the operations using threads. B-matrix transposition reduce the time taken to complete the operations but slightly.</p>
