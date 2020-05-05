@@ -1,4 +1,4 @@
-# 
+# Parallel large size matrix multiplication with C++11 Threads
 
 ## Experiments for Ubuntu:
 
