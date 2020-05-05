@@ -1,4 +1,4 @@
-# Large size matrix multiplication with C++11 Threads
+# Large size matrix multiplication C++11 Threads
 
 ## Experiments for Ubuntu:
 
