@@ -2,9 +2,8 @@
 
 <b>dr hab. inż.  Marek Pałkowski - prof. ZUT</b>
 
+<p><img src="https://www.wi.zut.edu.pl/images/stories/logotypy_ZUT/WIZUT.svg" alt="logo_wi_zut" width="200"/></p>
+
 <p>Faculty of Computer Science and Information Technology<br>
 West Pomeranian University of Technology<p>
-
-<p><img src="https://www.wi.zut.edu.pl/images/stories/logotypy_ZUT/WI_ang1.jpg" alt="logo_wi_zut" width="200"/></p>
-
 <p>Szczecin 2020<p>
