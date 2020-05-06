@@ -1,1 +1,1 @@
-## Mandelbrot set
+# Mandelbrot set C++11 Threads
