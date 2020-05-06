@@ -1,7 +1,7 @@
 # Welcome to the Parallel Programming Course wiki!
 
 #### Table of Contents  
-- [01 - ](https://github.com/kalickiPawel/Masters_Degree_Parallel_Programming/wiki/Laboratory-exercise-no.-01)  
+- [01 - Large size matrix multiplication with C++11 Threads](https://github.com/kalickiPawel/Masters_Degree_Parallel_Programming/wiki/Laboratory-exercise-no.-01)  
 - [02 - ](https://github.com/kalickiPawel/Masters_Degree_Parallel_Programming/wiki/Laboratory-exercise-no.-02)    
 - [03 - ](https://github.com/kalickiPawel/Masters_Degree_Parallel_Programming/wiki/Laboratory-exercise-no.-03)
 - [04 - ](https://github.com/kalickiPawel/Masters_Degree_Parallel_Programming/wiki/Laboratory-exercise-no.-04)
