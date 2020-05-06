@@ -1,7 +1,13 @@
 # Welcome to the Parallel Programming Course wiki!
 
 #### Table of Contents  
-- [01 - ]()  
-- [02 - ]()    
-- [03 - ]()
-- [04 - ]()
+- [01 - ](https://github.com/kalickiPawel/Masters_Degree_Parallel_Programming/wiki/Laboratory-exercise-no.-01)  
+- [02 - ](https://github.com/kalickiPawel/Masters_Degree_Parallel_Programming/wiki/Laboratory-exercise-no.-02)    
+- [03 - ](https://github.com/kalickiPawel/Masters_Degree_Parallel_Programming/wiki/Laboratory-exercise-no.-03)
+- [04 - ](https://github.com/kalickiPawel/Masters_Degree_Parallel_Programming/wiki/Laboratory-exercise-no.-04)
+- [05 - ](https://github.com/kalickiPawel/Masters_Degree_Parallel_Programming/wiki/Laboratory-exercise-no.-05)
+- [06 - ](https://github.com/kalickiPawel/Masters_Degree_Parallel_Programming/wiki/Laboratory-exercise-no.-06)
+- [07 - ](https://github.com/kalickiPawel/Masters_Degree_Parallel_Programming/wiki/Laboratory-exercise-no.-07)
+- [08 - ](https://github.com/kalickiPawel/Masters_Degree_Parallel_Programming/wiki/Laboratory-exercise-no.-08)
+- [09 - ](https://github.com/kalickiPawel/Masters_Degree_Parallel_Programming/wiki/Laboratory-exercise-no.-09)
+- [10 - ](https://github.com/kalickiPawel/Masters_Degree_Parallel_Programming/wiki/Laboratory-exercise-no.-10)
